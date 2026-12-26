@@ -29,7 +29,7 @@ export XDG_CONFIG_HOME="$CONFDIR"
 cd $GAMEDIR
 
 $ESUDO chmod +x $GAMEDIR/flipclock.${DEVICE_ARCH}
-
+# just adding a random comment to test the new builder
 $GPTOKEYB flipclock.${DEVICE_ARCH} -c flipclock.gptk &
 pm_platform_helper "flipclock.${DEVICE_ARCH}"
 ./flipclock.${DEVICE_ARCH} -f ./dists/flipclock.ttf
